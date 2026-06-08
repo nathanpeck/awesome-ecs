@@ -110,6 +110,7 @@ _Want to add something? Open a PR!_ 🙂
     - [React to ECS events such as crashed containers using a serverless function](https://medium.com/@laardee/subscribe-to-aws-ecs-event-stream-using-serverless-framework-74de3db66ddb)
     - [Run an ECS Task on every cluster instance](https://aws.amazon.com/blogs/compute/running-an-amazon-ecs-task-on-every-instance/)
     - [Accessing Rails console inside of an ECS task](https://github.com/mnc/rails-console-ecs)
+    - [Fortem](https://fortem.dev) — Fleet control plane for teams running 10+ ECS Fargate environments. Per-environment scheduling (60-70% cost reduction on dev/staging), fleet-wide visibility, developer self-service with RBAC, environment templates, AI diagnostics. Works with existing Terraform.
 - __CI/CD__
     - [AWS CodePipeline](https://github.com/awslabs/ecs-refarch-continuous-deployment)
     - [Atlassian Bamboo](https://bitbucket.org/atlassian/per-build-container)
